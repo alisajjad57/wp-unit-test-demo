@@ -24,13 +24,14 @@ math, formatting...), the faster and simpler your tests stay. Reserve
 
 ---
 
-## 2. One-time environment setup (ParrotOS)
+## 2. One-time environment setup (Linux)
 
 You already have PHP, Apache, MySQL, Composer, WP-CLI. You additionally need:
 
 ```bash
 sudo apt update
-sudo apt install subversion mysql-client -y
+sudo apt install subversion composer -y
+wp scaffold plugin-tests plugin_name
 ```
 
 `subversion` (`svn`) is required because `install-wp-tests.sh` pulls the
